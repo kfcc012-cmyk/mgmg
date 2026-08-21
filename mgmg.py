@@ -13,5 +13,5 @@ st.markdown(
     """
 )
 
-if st.button("Send balloons!"):
+if st.button("풍선을 한번 날려보세요!"):
     st.balloons()
